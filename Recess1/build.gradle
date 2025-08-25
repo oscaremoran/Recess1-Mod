@@ -1,0 +1,19 @@
+apply plugin: 'java'
+
+dependencies {
+    compileOnly project(':core')  // Use at compile time, not runtime
+}
+
+sourceSets {
+    main {
+        java.srcDirs = ['src/main/java']
+        resources.srcDirs = ['src/main/resources']
+    }
+}
+
+jar {
+    archiveBaseName.set('Recess1')
+    // Remove the runtimeClasspath line to avoid bundling dependencies
+}
+// to run it, go to terminal and enter ./gradlew :mods:Recess1:jar and then enter ./gradlew clean
+//./gradlew desktop:run

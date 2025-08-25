@@ -1,0 +1,10 @@
+{
+  "name": "Recess1",
+  "displayName": "Recess1",
+  "author": "oscarthegamer",
+  "description": "Changes Dagger's health and attack strength.",
+  "version": "1.0",
+  "main": "recess1.RecessMod",
+  "minGameVersion": "146"
+
+}
